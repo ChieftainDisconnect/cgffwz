@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+cryptography>=41.0.0
+pyyaml>=6.0
+pyperclip>=1.8.0
